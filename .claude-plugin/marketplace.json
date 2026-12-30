@@ -1,0 +1,15 @@
+{
+  "name": "finally-marketplace",
+  "description": "Local plugins for the FinAlly project",
+  "owner": {
+    "name": "FinAlly"
+  },
+  "plugins": [
+    {
+      "name": "independent-reviewer",
+      "description": "Runs an independent Codex review of the changes since the last commit whenever Claude finishes a task.",
+      "category": "development",
+      "source": "./independent-reviewer"
+    }
+  ]
+}

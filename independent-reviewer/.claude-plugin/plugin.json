@@ -1,0 +1,5 @@
+{
+  "name": "independent-reviewer",
+  "description": "Runs an independent Codex review of the changes since the last commit whenever Claude finishes a task.",
+  "version": "0.1.1"
+}
